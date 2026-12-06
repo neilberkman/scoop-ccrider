@@ -1,19 +1,19 @@
 {
-    "version": "1.20.0",
+    "version": "1.20.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/neilberkman/ccrider/releases/download/v1.20.0/ccrider_1.20.0_windows_amd64.zip",
+            "url": "https://github.com/neilberkman/ccrider/releases/download/v1.20.1/ccrider_1.20.1_windows_amd64.zip",
             "bin": [
                 "ccrider.exe"
             ],
-            "hash": "6a0fcb9aafc580056806244b1b6c2a9a3ad9dc78c004ab8f37a4045b8512f8fe"
+            "hash": "a5ac3e028895760a5a076a0f3f9a8bb2e7c0c9f31327e81c9562ff6e677388ed"
         },
         "arm64": {
-            "url": "https://github.com/neilberkman/ccrider/releases/download/v1.20.0/ccrider_1.20.0_windows_arm64.zip",
+            "url": "https://github.com/neilberkman/ccrider/releases/download/v1.20.1/ccrider_1.20.1_windows_arm64.zip",
             "bin": [
                 "ccrider.exe"
             ],
-            "hash": "a53995f279164544038d87baab75d125808f345fa018856f2a67acfb5627ebc6"
+            "hash": "57025bc80e0a2cdc372589acd1bcf2f590ca56666cbd98c7e95690f2a113b69e"
         }
     },
     "homepage": "https://github.com/neilberkman/ccrider",
